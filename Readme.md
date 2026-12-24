@@ -229,7 +229,7 @@ Potential improvements include:
 
 ## 12. Author
 
-Developed as an IoT monitoring project using Python, MQTT, and Flask.
+Developed as an IoT monitoring project using Python, MQTT, and Flask and Developed for Open source
 
 ## 13. License
 
