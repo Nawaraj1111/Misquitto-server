@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>IoT Monitoring Dashboard</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+    <header>
+
+        <h1>IoT Monitoring Dashboard - Nawaraj Luitel</h1>
+        <p>Welcome to the IoT Monitoring Dashboard</p>
+
+        <p>Real-Time Temperature & Humidity Monitoring</p>
+
+        <div id="connection-status" class="status">
+            Connecting...
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- Sensor Cards -->
+
+        <section class="sensor-container">
+
+            <div class="sensor-card temperature">
+
+                <div class="icon">🌡️</div>
+
+                <h2>Temperature</h2>
+
+                <div class="sensor-value">
+                    <span id="temperature">--</span>
+                    <span>°C</span>
+                </div>
+
+                <p>Current Temperature</p>
+
+            </div>
+
+
+            <div class="sensor-card humidity">
+
+                <div class="icon">💧</div>
+
+                <h2>Humidity</h2>
+
+                <div class="sensor-value">
+                    <span id="humidity">--</span>
+                    <span>%</span>
+                </div>
+
+                <p>Current Humidity</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Last Updated -->
+
+        <section class="last-updated">
+
+            Last Updated:
+
+            <span id="timestamp">Waiting for data...</span>
+
+        </section>
+
+
+        <!-- Temperature Chart -->
+
+        <section class="chart-card">
+
+            <h2>Temperature History</h2>
+
+            <canvas id="temperatureChart"></canvas>
+
+        </section>
+
+
+        <!-- Humidity Chart -->
+
+        <section class="chart-card">
+
+            <h2>Humidity History</h2>
+
+            <canvas id="humidityChart"></canvas>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        <p>IoT Monitoring System | Powered by MQTT and Flask</p>
+    </footer>
+
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>

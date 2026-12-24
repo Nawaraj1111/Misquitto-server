@@ -1,0 +1,123 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+header {
+    background: #1e3a8a;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #dbeafe;
+}
+
+.status {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 7px 16px;
+    background: #15803d;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+.status.disconnected {
+    background: #dc2626;
+}
+
+main {
+    max-width: 1100px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+.sensor-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.sensor-card {
+    background: white;
+    padding: 30px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+.sensor-card h2 {
+    margin: 12px 0;
+    font-size: 20px;
+}
+
+.icon {
+    font-size: 35px;
+}
+
+.sensor-value {
+    font-size: 42px;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+.temperature .sensor-value {
+    color: #2563eb;
+}
+
+.humidity .sensor-value {
+    color: #059669;
+}
+
+.sensor-card p {
+    color: #64748b;
+}
+
+.last-updated {
+    text-align: center;
+    margin: 25px 0;
+    color: #475569;
+}
+
+.chart-card {
+    background: white;
+    padding: 25px;
+    margin: 25px 0;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+.chart-card h2 {
+    margin-bottom: 25px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #64748b;
+}
+
+@media (max-width: 650px) {
+
+    .sensor-container {
+        grid-template-columns: 1fr;
+    }
+
+    .sensor-value {
+        font-size: 34px;
+    }
+
+}
